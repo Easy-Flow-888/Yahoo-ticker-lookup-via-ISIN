@@ -1,3 +1,5 @@
+yaml
+
 """Looks up a Yahoo Finance ticker for each ISIN and writes isin_yahoo_tickers.csv.
 Usage:  pip install requests   then   python yahoo_lookup.py
 Run it on your own computer (needs internet access to Yahoo)."""
