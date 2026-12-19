@@ -1,4 +1,3 @@
-yaml
 name: Yahoo lookup
 on: workflow_dispatch
 permissions:
